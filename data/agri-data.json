@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-02T12:54:41.483Z",
+ "updated": "2026-11-09T13:26:41.210Z",
  "regions": [
   {
    "id": "fs",
@@ -44,16 +44,12 @@
  ],
  "enso": {
   "latest": {
-   "month": "2026-08",
-   "oni": 2.16,
+   "month": "2026-09",
+   "oni": 2.46,
    "phase": "El Niño",
    "strength": "very strong"
   },
   "history": [
-   {
-    "month": "2021-09",
-    "oni": -0.64
-   },
    {
     "month": "2021-10",
     "oni": -0.77
@@ -288,70 +284,74 @@
    },
    {
     "month": "2026-08",
-    "oni": 2.16
+    "oni": 2.12
+   },
+   {
+    "month": "2026-09",
+    "oni": 2.46
    }
   ],
   "forecast": [
    {
-    "month": "2026-09",
-    "oni": 2.11,
-    "lo": 1.87,
-    "hi": 2.35
-   },
-   {
     "month": "2026-10",
-    "oni": 2.06,
-    "lo": 1.72,
-    "hi": 2.39
+    "oni": 2.4,
+    "lo": 2.16,
+    "hi": 2.64
    },
    {
     "month": "2026-11",
-    "oni": 2.01,
-    "lo": 1.6,
-    "hi": 2.41
+    "oni": 2.35,
+    "lo": 2.01,
+    "hi": 2.68
    },
    {
     "month": "2026-12",
-    "oni": 1.96,
-    "lo": 1.49,
-    "hi": 2.42
+    "oni": 2.29,
+    "lo": 1.88,
+    "hi": 2.7
    },
    {
     "month": "2027-01",
-    "oni": 1.91,
-    "lo": 1.4,
-    "hi": 2.42
+    "oni": 2.24,
+    "lo": 1.77,
+    "hi": 2.7
    },
    {
     "month": "2027-02",
-    "oni": 1.86,
-    "lo": 1.31,
-    "hi": 2.42
+    "oni": 2.19,
+    "lo": 1.67,
+    "hi": 2.7
    },
    {
     "month": "2027-03",
-    "oni": 1.82,
-    "lo": 1.23,
-    "hi": 2.41
+    "oni": 2.14,
+    "lo": 1.58,
+    "hi": 2.69
    },
    {
     "month": "2027-04",
-    "oni": 1.77,
-    "lo": 1.15,
-    "hi": 2.4
+    "oni": 2.09,
+    "lo": 1.49,
+    "hi": 2.68
    },
    {
     "month": "2027-05",
-    "oni": 1.73,
-    "lo": 1.08,
-    "hi": 2.38
+    "oni": 2.04,
+    "lo": 1.41,
+    "hi": 2.67
+   },
+   {
+    "month": "2027-06",
+    "oni": 1.99,
+    "lo": 1.33,
+    "hi": 2.65
    }
   ],
   "model": {
    "type": "AR(1) persistence",
-   "phi": 0.973,
+   "phi": 0.975,
    "sigma": 0.189,
-   "n": 919
+   "n": 920
   }
  },
  "yield": {
@@ -637,22 +637,16 @@
   },
   "outlook": {
    "harvestYear": 2027,
-   "seasonOni": 1.94,
+   "seasonOni": 2.27,
    "trendKgha": 6124,
-   "predictedKgha": 5107,
-   "changeVsTrendPct": -16.6,
-   "lo": 3916,
-   "hi": 6660
+   "predictedKgha": 4950,
+   "changeVsTrendPct": -19.2,
+   "lo": 3796,
+   "hi": 6456
   }
  },
  "price": {
   "history": [
-   {
-    "month": "2023-10",
-    "zar": 4399,
-    "usd": 230.7,
-    "fx": 19.07
-   },
    {
     "month": "2023-11",
     "zar": 3918,
@@ -862,58 +856,64 @@
     "zar": 3884,
     "usd": 239.6,
     "fx": 16.21
+   },
+   {
+    "month": "2026-10",
+    "zar": 3752,
+    "usd": 226.5,
+    "fx": 16.56
    }
   ],
   "forecast": [
    {
-    "month": "2026-10",
-    "zar": 3824,
-    "lo": 3511,
-    "hi": 4164,
-    "neutralZar": 3911
-   },
-   {
     "month": "2026-11",
-    "zar": 3729,
-    "lo": 3280,
-    "hi": 4240,
-    "neutralZar": 3926
+    "zar": 3677,
+    "lo": 3377,
+    "hi": 4004,
+    "neutralZar": 3775
    },
    {
     "month": "2026-12",
-    "zar": 3639,
-    "lo": 3110,
-    "hi": 4257,
-    "neutralZar": 3945
+    "zar": 3586,
+    "lo": 3155,
+    "hi": 4077,
+    "neutralZar": 3794
    },
    {
     "month": "2027-01",
-    "zar": 3539,
-    "lo": 2946,
-    "hi": 4251,
-    "neutralZar": 3958
+    "zar": 3489,
+    "lo": 2982,
+    "hi": 4082,
+    "neutralZar": 3814
    },
    {
     "month": "2027-02",
-    "zar": 3452,
-    "lo": 2800,
-    "hi": 4257,
-    "neutralZar": 3965
+    "zar": 3385,
+    "lo": 2818,
+    "hi": 4068,
+    "neutralZar": 3831
    },
    {
     "month": "2027-03",
-    "zar": 3388,
-    "lo": 2688,
-    "hi": 4272,
-    "neutralZar": 3977
+    "zar": 3288,
+    "lo": 2667,
+    "hi": 4053,
+    "neutralZar": 3845
+   },
+   {
+    "month": "2027-04",
+    "zar": 3219,
+    "lo": 2554,
+    "hi": 4056,
+    "neutralZar": 3862
    }
   ],
   "model": {
    "type": "6-month log return ~ ONI + (price − 12-month mean)",
-   "oniEffect6mPct": -7.2,
+   "oniEffect6mPct": -7.1,
    "oniEffect6mSe": 1.4,
    "r2_6m": 0.09,
-   "n": 304
+   "n": 305
   },
   "source": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx"
  },
@@ -925,8 +925,43 @@
    "lat": -27.39,
    "lon": 26.62,
    "season": "summer",
-   "months": [],
-   "error": true
+   "months": [
+    {
+     "month": "2026-12",
+     "mm": 129,
+     "normalMm": 87,
+     "pctOfNormal": 148,
+     "probBelow": 6
+    },
+    {
+     "month": "2027-01",
+     "mm": 103,
+     "normalMm": 91,
+     "pctOfNormal": 113,
+     "probBelow": 37
+    },
+    {
+     "month": "2027-02",
+     "mm": 89,
+     "normalMm": 72,
+     "pctOfNormal": 123,
+     "probBelow": 31
+    },
+    {
+     "month": "2027-03",
+     "mm": 77,
+     "normalMm": 59,
+     "pctOfNormal": 130,
+     "probBelow": 35
+    },
+    {
+     "month": "2027-04",
+     "mm": 38,
+     "normalMm": 42,
+     "pctOfNormal": 91,
+     "probBelow": 59
+    }
+   ]
   },
   {
    "id": "nw",
@@ -935,8 +970,43 @@
    "lat": -26.15,
    "lon": 26.16,
    "season": "summer",
-   "months": [],
-   "error": true
+   "months": [
+    {
+     "month": "2026-12",
+     "mm": 123,
+     "normalMm": 95,
+     "pctOfNormal": 130,
+     "probBelow": 16
+    },
+    {
+     "month": "2027-01",
+     "mm": 95,
+     "normalMm": 91,
+     "pctOfNormal": 105,
+     "probBelow": 41
+    },
+    {
+     "month": "2027-02",
+     "mm": 84,
+     "normalMm": 95,
+     "pctOfNormal": 88,
+     "probBelow": 49
+    },
+    {
+     "month": "2027-03",
+     "mm": 70,
+     "normalMm": 72,
+     "pctOfNormal": 97,
+     "probBelow": 53
+    },
+    {
+     "month": "2027-04",
+     "mm": 29,
+     "normalMm": 40,
+     "pctOfNormal": 72,
+     "probBelow": 65
+    }
+   ]
   },
   {
    "id": "mp",
@@ -945,8 +1015,43 @@
    "lat": -26.46,
    "lon": 29.47,
    "season": "summer",
-   "months": [],
-   "error": true
+   "months": [
+    {
+     "month": "2026-12",
+     "mm": 183,
+     "normalMm": 144,
+     "pctOfNormal": 126,
+     "probBelow": 14
+    },
+    {
+     "month": "2027-01",
+     "mm": 140,
+     "normalMm": 131,
+     "pctOfNormal": 107,
+     "probBelow": 29
+    },
+    {
+     "month": "2027-02",
+     "mm": 116,
+     "normalMm": 93,
+     "pctOfNormal": 124,
+     "probBelow": 6
+    },
+    {
+     "month": "2027-03",
+     "mm": 99,
+     "normalMm": 89,
+     "pctOfNormal": 112,
+     "probBelow": 29
+    },
+    {
+     "month": "2027-04",
+     "mm": 48,
+     "normalMm": 41,
+     "pctOfNormal": 117,
+     "probBelow": 45
+    }
+   ]
   },
   {
    "id": "kzn",
@@ -955,8 +1060,43 @@
    "lat": -29.06,
    "lon": 30.59,
    "season": "summer",
-   "months": [],
-   "error": true
+   "months": [
+    {
+     "month": "2026-12",
+     "mm": 154,
+     "normalMm": 107,
+     "pctOfNormal": 144,
+     "probBelow": 0
+    },
+    {
+     "month": "2027-01",
+     "mm": 126,
+     "normalMm": 107,
+     "pctOfNormal": 118,
+     "probBelow": 22
+    },
+    {
+     "month": "2027-02",
+     "mm": 105,
+     "normalMm": 94,
+     "pctOfNormal": 112,
+     "probBelow": 22
+    },
+    {
+     "month": "2027-03",
+     "mm": 87,
+     "normalMm": 79,
+     "pctOfNormal": 110,
+     "probBelow": 25
+    },
+    {
+     "month": "2027-04",
+     "mm": 54,
+     "normalMm": 45,
+     "pctOfNormal": 118,
+     "probBelow": 33
+    }
+   ]
   },
   {
    "id": "wc",
@@ -965,8 +1105,43 @@
    "lat": -33.46,
    "lon": 18.73,
    "season": "winter",
-   "months": [],
-   "error": true
+   "months": [
+    {
+     "month": "2026-12",
+     "mm": 15,
+     "normalMm": 16,
+     "pctOfNormal": 94,
+     "probBelow": 59
+    },
+    {
+     "month": "2027-01",
+     "mm": 16,
+     "normalMm": 13,
+     "pctOfNormal": 122,
+     "probBelow": 49
+    },
+    {
+     "month": "2027-02",
+     "mm": 16,
+     "normalMm": 12,
+     "pctOfNormal": 135,
+     "probBelow": 41
+    },
+    {
+     "month": "2027-03",
+     "mm": 20,
+     "normalMm": 14,
+     "pctOfNormal": 142,
+     "probBelow": 47
+    },
+    {
+     "month": "2027-04",
+     "mm": 41,
+     "normalMm": 40,
+     "pctOfNormal": 103,
+     "probBelow": 49
+    }
+   ]
   }
  ],
  "sources": {
