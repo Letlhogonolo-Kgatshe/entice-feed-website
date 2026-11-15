@@ -1,11 +1,19 @@
 /* Entice Feed shared styles (used with Tailwind CDN) */
+:root { --ease-out: cubic-bezier(0.23, 1, 0.32, 1); }
+html { -webkit-tap-highlight-color: transparent; }
 body { -webkit-font-smoothing: antialiased; }
+h1, h2, h3 { letter-spacing: -0.035em; text-wrap: balance; }
+.tnum { font-variant-numeric: tabular-nums; }
+/* Press feedback on every button-like control */
+a.topic-link, button, .tab-btn, .btn-press { touch-action: manipulation; transition: transform 160ms var(--ease-out), background-color .2s, border-color .2s, color .2s; }
+a.topic-link:active, button:active, .tab-btn:active, .btn-press:active { transform: scale(0.97); }
 [x-cloak] { display: none; }
-.reveal { opacity: 0; transform: translateY(16px); transition: opacity .7s ease, transform .7s ease; }
-.reveal.visible { opacity: 1; transform: none; }
+/* Sections used to fade in on scroll; content now shows straight away. */
+.reveal { opacity: 1; }
 @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
-    .reveal { opacity: 1; transform: none; transition: none; }
+    a.topic-link, button, .tab-btn, .btn-press { transition: none; }
+    a.topic-link:active, button:active, .tab-btn:active, .btn-press:active { transform: none; }
 }
 .tab-btn[aria-selected="true"] { background: #1b5e20; color: #fff; box-shadow: 0 6px 20px -8px rgba(27,94,32,.6); }
 .tab-btn[aria-selected="true"] svg { color: #ffd600; }

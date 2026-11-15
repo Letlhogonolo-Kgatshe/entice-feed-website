@@ -13,7 +13,7 @@
     <link rel="icon" href="logo.jpg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="assets/theme.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
@@ -22,68 +22,58 @@
 <body class="bg-white text-gray-800 font-sans">
     <main id="main">
         <!-- Hero -->
-        <section id="home" class="relative overflow-hidden pt-28 pb-16 lg:pt-36 lg:pb-24 bg-gradient-to-b from-brand-50 via-white to-white">
-            <div class="absolute inset-0 grid-bg opacity-60 pointer-events-none" aria-hidden="true"></div>
-            <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-                <div>
-                    <p class="inline-flex items-center gap-2 text-xs font-semibold tracking-wide uppercase text-brand-700 bg-white border border-brand-200 rounded-full px-3 py-1.5 shadow-sm">
-                        <span class="w-2 h-2 rounded-full bg-harvest-400"></span> Agri-SaaS · Made for South Africa
-                    </p>
-                    <h1 class="mt-6 text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-brand-900 leading-[1.05]">
-                        Revolutionizing South African <span class="relative whitespace-nowrap text-brand-500">agriculture<svg class="absolute -bottom-2 left-0 w-full h-3 text-harvest-400" viewBox="0 0 200 12" preserveAspectRatio="none" aria-hidden="true"><path d="M2 9c50-6 146-8 196-2" stroke="currentColor" stroke-width="4" fill="none" stroke-linecap="round"/></svg></span>
-                    </h1>
-                    <p class="mt-6 text-lg text-gray-600 max-w-xl">Entice Feed is building a differentiated Agricultural Software-as-a-Service platform that connects all players in the agricultural value chain through a smart, inclusive digital ecosystem.</p>
+        <section id="home" class="pt-28 pb-14 lg:pt-36 lg:pb-20 bg-[#f5f6f1] border-b border-black/5">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+                <div class="lg:col-span-5 lg:pt-6">
+                    <p class="font-mono text-xs text-gray-600">Agri-SaaS · built in South Africa · works offline</p>
+                    <h1 class="mt-5 text-4xl sm:text-5xl lg:text-[3.6rem] font-semibold text-brand-900 leading-[1.02]">Plan the season with live climate and market data.</h1>
+                    <p class="mt-6 text-lg text-gray-600 max-w-xl">One platform for the whole value chain, from farmers to buyers, with El Niño, harvest and maize-price forecasts refreshed every week.</p>
                     <div class="mt-8 flex flex-col sm:flex-row gap-3">
-                        <a href="contact.html" data-topic="Demo request" class="topic-link inline-flex justify-center items-center gap-2 px-6 py-3.5 rounded-xl font-semibold bg-brand-700 text-white hover:bg-brand-900 transition shadow-soft">
+                        <a href="contact.html" data-topic="Demo request" class="topic-link inline-flex justify-center items-center gap-2 px-6 py-3.5 rounded-xl font-medium bg-brand-900 text-white hover:bg-brand-700">
                             Request a demo
-                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></svg>
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></svg>
                         </a>
-                        <a href="contact.html" data-topic="Investor deck request" class="topic-link inline-flex justify-center items-center px-6 py-3.5 rounded-xl font-semibold bg-white text-brand-900 border border-brand-200 hover:border-brand-500 transition">Get the investor deck</a>
+                        <a href="contact.html" data-topic="Investor deck request" class="topic-link inline-flex justify-center items-center px-6 py-3.5 rounded-xl font-medium bg-white text-brand-900 border border-black/10 hover:border-brand-500">Get the investor deck</a>
                     </div>
-                    <dl class="mt-10 grid grid-cols-3 gap-6 max-w-md">
-                        <div><dt class="text-xs text-gray-500">Value chain</dt><dd class="font-bold text-brand-900">5 stakeholders</dd></div>
-                        <div><dt class="text-xs text-gray-500">Works</dt><dd class="font-bold text-brand-900">Offline-first</dd></div>
-                        <div><dt class="text-xs text-gray-500">Built in</dt><dd class="font-bold text-brand-900">South Africa</dd></div>
+                    <dl class="mt-10 grid grid-cols-3 gap-6 max-w-md border-t border-black/10 pt-5">
+                        <div><dt class="text-xs text-gray-500">Value chain</dt><dd class="font-semibold text-brand-900">5 stakeholders</dd></div>
+                        <div><dt class="text-xs text-gray-500">Works</dt><dd class="font-semibold text-brand-900">Offline-first</dd></div>
+                        <div><dt class="text-xs text-gray-500">Built in</dt><dd class="font-semibold text-brand-900">South Africa</dd></div>
                     </dl>
                 </div>
 
-                <!-- Product preview -->
-                <div class="relative">
-                    <div class="absolute -top-8 -right-8 w-64 h-64 bg-harvest-300/40 rounded-full blur-3xl" aria-hidden="true"></div>
-                    <div class="relative bg-white rounded-3xl shadow-soft ring-1 ring-black/5 p-5">
-                        <div class="flex items-center justify-between">
-                            <div>
-                                <p class="text-xs text-gray-500">Climate watch · South Africa</p>
-                                <p class="font-bold text-brand-900">El Niño index (ONI) &amp; outlook</p>
-                            </div>
-                            <span class="inline-flex items-center gap-1.5 text-xs font-semibold text-brand-700 bg-brand-50 px-2.5 py-1 rounded-full"><span class="w-1.5 h-1.5 rounded-full bg-brand-500 animate-pulse"></span>Live data</span>
+                <!-- Live climate watch -->
+                <div class="lg:col-span-7 bg-white rounded-3xl border border-black/[0.07] p-5 sm:p-6">
+                    <div class="flex items-start justify-between gap-4">
+                        <div>
+                            <p class="text-xs text-gray-500">Climate watch · South Africa</p>
+                            <p class="font-semibold text-brand-900">El Niño index (ONI) and outlook</p>
                         </div>
-                        <div class="h-44 mt-3"><canvas id="hero-chart" aria-label="Oceanic Niño Index for the last two years with a nine-month outlook" role="img"></canvas></div>
-                        <div class="grid grid-cols-3 gap-3 mt-4">
-                            <div class="rounded-xl bg-brand-50 p-3"><p class="text-[11px] text-gray-500" id="h-oni-label">ONI</p><p class="font-bold text-brand-900" id="h-oni">…</p></div>
-                            <div class="rounded-xl bg-harvest-300/30 p-3"><p class="text-[11px] text-gray-500" id="h-yield-label">Harvest outlook</p><p class="font-bold text-soil-700" id="h-yield">…</p></div>
-                            <div class="rounded-xl bg-brand-50 p-3"><p class="text-[11px] text-gray-500">World maize</p><p class="font-bold text-brand-900" id="h-price">…</p></div>
-                        </div>
+                        <span class="inline-flex shrink-0 whitespace-nowrap items-center gap-1.5 text-xs font-medium text-brand-700 bg-brand-50 px-2.5 py-1 rounded-full"><span class="w-1.5 h-1.5 rounded-full bg-brand-500"></span>Live data</span>
                     </div>
-                    <div class="absolute -bottom-6 -left-4 sm:-left-8 bg-white rounded-2xl shadow-soft ring-1 ring-black/5 px-4 py-3 flex items-center gap-3">
-                        <span class="w-9 h-9 rounded-full bg-harvest-400 grid place-items-center text-brand-900">
-                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v4m0 4h.01M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/></svg>
-                        </span>
-                        <div><p class="text-xs text-gray-500">Climate risk alert</p><p class="text-sm font-semibold text-brand-900" id="h-alert">Loading live data…</p></div>
+                    <div class="h-56 sm:h-64 mt-4"><canvas id="hero-chart" aria-label="Oceanic Niño Index for the last two years with a nine-month outlook" role="img"></canvas></div>
+                    <div class="grid grid-cols-3 gap-4 mt-5">
+                        <div class="border-t border-black/10 pt-3"><p class="text-xs text-gray-500" id="h-oni-label">ONI</p><p class="text-xl sm:text-2xl font-semibold text-brand-900 tnum" id="h-oni">…</p></div>
+                        <div class="border-t border-black/10 pt-3"><p class="text-xs text-gray-500" id="h-yield-label">Harvest outlook</p><p class="text-xl sm:text-2xl font-semibold text-soil-700 tnum" id="h-yield">…</p></div>
+                        <div class="border-t border-black/10 pt-3"><p class="text-xs text-gray-500">World maize</p><p class="text-xl sm:text-2xl font-semibold text-brand-900 tnum" id="h-price">…</p></div>
+                    </div>
+                    <div class="mt-5 flex items-center gap-3 rounded-2xl bg-harvest-300/25 px-4 py-3">
+                        <svg class="w-5 h-5 shrink-0 text-soil-700" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v4m0 4h.01M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/></svg>
+                        <p class="text-sm"><span class="text-gray-600">Climate risk alert:</span> <span class="font-semibold text-brand-900" id="h-alert">Loading live data…</span></p>
                     </div>
                 </div>
             </div>
-            <p class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-12 text-[11px] text-gray-400">Live data from NOAA, the World Bank and Open-Meteo · <span id="h-updated">updating weekly</span> · <a href="insights.html#method" class="underline hover:text-brand-700">see methodology</a></p>
+            <p class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-10 text-xs text-gray-500">Live data from NOAA, the World Bank and Open-Meteo · <span id="h-updated">updating weekly</span> · <a href="insights.html#method" class="underline hover:text-brand-700">see methodology</a></p>
         </section>
 
         <!-- Stats -->
         <section aria-label="Impact" class="py-12">
             <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="grid grid-cols-2 md:grid-cols-4 gap-4 reveal">
-                    <div class="rounded-2xl bg-brand-900 text-white p-6"><p class="text-4xl font-extrabold"><span class="counter" data-to="85">0</span>%</p><p class="text-sm text-brand-100 mt-1">Increased efficiency</p></div>
-                    <div class="rounded-2xl bg-brand-50 p-6"><p class="text-4xl font-extrabold text-brand-900"><span class="counter" data-to="30">0</span>+</p><p class="text-sm text-gray-600 mt-1">Partner organisations</p></div>
-                    <div class="rounded-2xl bg-brand-50 p-6"><p class="text-4xl font-extrabold text-brand-900"><span class="counter" data-to="5000">0</span>+</p><p class="text-sm text-gray-600 mt-1">Farmers connected</p></div>
-                    <div class="rounded-2xl bg-harvest-400 p-6"><p class="text-4xl font-extrabold text-brand-900"><span class="counter" data-to="20">0</span>%</p><p class="text-sm text-brand-900/80 mt-1">Yield improvement</p></div>
+                    <div class="rounded-2xl bg-brand-900 text-white p-6"><p class="text-4xl font-semibold"><span class="counter" data-to="85">0</span>%</p><p class="text-sm text-brand-100 mt-1">Increased efficiency</p></div>
+                    <div class="rounded-2xl bg-brand-50 p-6"><p class="text-4xl font-semibold text-brand-900"><span class="counter" data-to="30">0</span>+</p><p class="text-sm text-gray-600 mt-1">Partner organisations</p></div>
+                    <div class="rounded-2xl bg-brand-50 p-6"><p class="text-4xl font-semibold text-brand-900"><span class="counter" data-to="5000">0</span>+</p><p class="text-sm text-gray-600 mt-1">Farmers connected</p></div>
+                    <div class="rounded-2xl bg-harvest-400 p-6"><p class="text-4xl font-semibold text-brand-900"><span class="counter" data-to="20">0</span>%</p><p class="text-sm text-brand-900/80 mt-1">Yield improvement</p></div>
                 </div>
             </div>
         </section>
@@ -93,7 +83,7 @@
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="text-center max-w-2xl mx-auto reveal">
                     <p class="text-sm font-semibold text-brand-500 uppercase tracking-wider">Who it's for</p>
-                    <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold text-brand-900 tracking-tight">Pick your role, see what's in it for you</h2>
+                    <h2 class="mt-2 text-3xl sm:text-4xl font-semibold text-brand-900 tracking-tight">Pick your role, see what's in it for you</h2>
                     <p class="mt-4 text-gray-600">No jargon and no guesswork: every part of the value chain gets clear, practical tools.</p>
                 </div>
                 <div class="mt-10 grid grid-cols-2 md:grid-cols-5 gap-4" id="role-grid"></div>
@@ -105,7 +95,7 @@
             <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="text-center max-w-2xl mx-auto reveal">
                     <p class="text-sm font-semibold text-brand-500 uppercase tracking-wider">How it works</p>
-                    <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold text-brand-900 tracking-tight">From field to market in three steps</h2>
+                    <h2 class="mt-2 text-3xl sm:text-4xl font-semibold text-brand-900 tracking-tight">From field to market in three steps</h2>
                 </div>
                 <ol class="mt-12 grid grid-cols-1 md:grid-cols-3 gap-6">
                     <li class="reveal relative rounded-3xl border border-gray-100 p-7 bg-white hover:shadow-soft transition">
@@ -132,7 +122,7 @@
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="text-center max-w-2xl mx-auto reveal">
                     <p class="text-sm font-semibold text-brand-500 uppercase tracking-wider">The platform</p>
-                    <h2 class="mt-2 text-3xl sm:text-4xl font-extrabold text-brand-900 tracking-tight">Core differentiation strategy</h2>
+                    <h2 class="mt-2 text-3xl sm:text-4xl font-semibold text-brand-900 tracking-tight">Core differentiation strategy</h2>
                     <p class="mt-4 text-gray-600">Our platform is built on key pillars that set us apart in the agricultural technology landscape.</p>
                 </div>
                 <div id="feature-grid" class="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
@@ -145,7 +135,7 @@
                 <div class="reveal rounded-3xl bg-gradient-to-br from-brand-700 to-brand-900 text-white p-10 sm:p-14 flex flex-col md:flex-row items-start md:items-center justify-between gap-6 relative overflow-hidden">
                     <div class="absolute -right-10 -bottom-16 w-72 h-72 bg-harvest-400/30 rounded-full blur-3xl" aria-hidden="true"></div>
                     <div class="relative">
-                        <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight">Unlock the power of data-driven agriculture</h2>
+                        <h2 class="text-2xl sm:text-3xl font-semibold tracking-tight">Unlock the power of data-driven agriculture</h2>
                         <p class="mt-2 text-brand-100">See Entice Feed working with your own farm data.</p>
                     </div>
                     <a href="contact.html" data-topic="Demo request" class="topic-link relative shrink-0 px-6 py-3.5 rounded-xl font-semibold bg-harvest-400 text-brand-900 hover:bg-harvest-300 transition">Book a demo</a>

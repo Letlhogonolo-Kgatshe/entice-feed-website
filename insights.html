@@ -13,7 +13,7 @@
     <link rel="icon" href="logo.jpg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="assets/theme.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
@@ -27,7 +27,7 @@
                 <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 reveal">
                     <div class="max-w-2xl">
                         <p class="text-sm font-semibold text-brand-500 uppercase tracking-wider">Live climate &amp; market intelligence</p>
-                        <h1 class="mt-2 text-4xl sm:text-5xl font-extrabold text-brand-900 tracking-tight">Plan the season with real data</h1>
+                        <h1 class="mt-2 text-4xl sm:text-5xl font-semibold text-brand-900 tracking-tight">Plan the season with real data</h1>
                         <p class="mt-4 text-gray-600">Forecasts built from public climate and market data, refreshed every week, plus live weather for South Africa's main growing regions.</p>
                     </div>
                     <p class="text-xs text-gray-500" id="intel-updated"></p>
@@ -72,12 +72,12 @@
                     <article class="reveal rounded-3xl bg-brand-900 text-white shadow-soft p-6">
                         <div class="flex items-start justify-between gap-3">
                             <div><p class="text-xs text-brand-100/80">Live · Open-Meteo</p><h3 class="font-bold text-lg">Next 7 days: <span id="wx-region"></span></h3></div>
-                            <span class="inline-flex items-center gap-1.5 text-xs font-semibold bg-white/10 px-2.5 py-1 rounded-full"><span class="w-1.5 h-1.5 rounded-full bg-harvest-400 animate-pulse"></span>Live</span>
+                            <span class="inline-flex items-center gap-1.5 text-xs font-semibold bg-white/10 px-2.5 py-1 rounded-full"><span class="w-1.5 h-1.5 rounded-full bg-harvest-400"></span>Live</span>
                         </div>
                         <div class="grid grid-cols-3 gap-3 mt-5">
-                            <div class="rounded-2xl bg-white/10 p-3"><p class="text-[11px] text-brand-100">Rain (7 days)</p><p class="text-xl font-extrabold" id="wx-rain">…</p></div>
-                            <div class="rounded-2xl bg-white/10 p-3"><p class="text-[11px] text-brand-100">Soil moisture</p><p class="text-xl font-extrabold" id="wx-soil">…</p></div>
-                            <div class="rounded-2xl bg-white/10 p-3"><p class="text-[11px] text-brand-100">Max temp</p><p class="text-xl font-extrabold" id="wx-tmax">…</p></div>
+                            <div class="rounded-2xl bg-white/10 p-3"><p class="text-[11px] text-brand-100">Rain (7 days)</p><p class="text-xl font-semibold" id="wx-rain">…</p></div>
+                            <div class="rounded-2xl bg-white/10 p-3"><p class="text-[11px] text-brand-100">Soil moisture</p><p class="text-xl font-semibold" id="wx-soil">…</p></div>
+                            <div class="rounded-2xl bg-white/10 p-3"><p class="text-[11px] text-brand-100">Max temp</p><p class="text-xl font-semibold" id="wx-tmax">…</p></div>
                         </div>
                         <div class="mt-5 grid grid-cols-7 gap-1.5 text-center text-xs" id="wx-days"></div>
                         <p class="mt-4 text-sm text-brand-50" id="wx-advice"></p>

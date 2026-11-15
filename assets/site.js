@@ -31,7 +31,7 @@
     // ── Header ──────────────────────────────────────────────────────────
     const header = document.createElement('header');
     header.id = 'site-header';
-    header.className = 'fixed inset-x-0 top-0 z-50 transition-all duration-300' + (isHome ? '' : ' scrolled');
+    header.className = 'fixed inset-x-0 top-0 z-50 transition-[background-color,box-shadow] duration-200' + (isHome ? '' : ' scrolled');
     header.innerHTML = `
         <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[100] bg-brand-700 text-white px-4 py-2 rounded-lg">Skip to content</a>
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
