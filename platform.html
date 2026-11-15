@@ -194,10 +194,10 @@
         // ── Auctions (sample lots) ──────────────────────────────────────────
         const now = Date.now();
         const LOTS = [
-            { crop: 'Yellow maize', grade: 'Grade YM1', qty: '120 t', region: 'Free State', bid: 4120, bids: 14, ends: now + 2 * 3600e3 + 14 * 60e3, emoji: '🌽' },
-            { crop: 'Wheat', grade: 'Grade B1', qty: '80 t', region: 'Western Cape', bid: 5350, bids: 9, ends: now + 5 * 3600e3 + 3 * 60e3, emoji: '🌾' },
-            { crop: 'Soybeans', grade: 'Grade 1', qty: '45 t', region: 'Mpumalanga', bid: 7980, bids: 21, ends: now + 47 * 60e3, emoji: '🫘' },
-            { crop: 'Sunflower seed', grade: 'Grade FH1', qty: '60 t', region: 'North West', bid: 8240, bids: 6, ends: now + 26 * 3600e3, emoji: '🌻' },
+            { crop: 'Yellow maize', grade: 'Grade YM1', qty: '120 t', region: 'Free State', bid: 4120, bids: 14, ends: now + 2 * 3600e3 + 14 * 60e3, emoji: '<svg class="w-9 h-9" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21v-9"/><path d="M12 12c0-4 3-7 8-7 0 4-3 7-8 7z"/><path d="M12 14c0-3-2.5-5-7-5 0 3 2.5 5 7 5z"/></svg>' },
+            { crop: 'Wheat', grade: 'Grade B1', qty: '80 t', region: 'Western Cape', bid: 5350, bids: 9, ends: now + 5 * 3600e3 + 3 * 60e3, emoji: '<svg class="w-9 h-9" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21v-9"/><path d="M12 12c0-4 3-7 8-7 0 4-3 7-8 7z"/><path d="M12 14c0-3-2.5-5-7-5 0 3 2.5 5 7 5z"/></svg>' },
+            { crop: 'Soybeans', grade: 'Grade 1', qty: '45 t', region: 'Mpumalanga', bid: 7980, bids: 21, ends: now + 47 * 60e3, emoji: '<svg class="w-9 h-9" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21v-9"/><path d="M12 12c0-4 3-7 8-7 0 4-3 7-8 7z"/><path d="M12 14c0-3-2.5-5-7-5 0 3 2.5 5 7 5z"/></svg>' },
+            { crop: 'Sunflower seed', grade: 'Grade FH1', qty: '60 t', region: 'North West', bid: 8240, bids: 6, ends: now + 26 * 3600e3, emoji: '<svg class="w-9 h-9" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21v-9"/><path d="M12 12c0-4 3-7 8-7 0 4-3 7-8 7z"/><path d="M12 14c0-3-2.5-5-7-5 0 3 2.5 5 7 5z"/></svg>' },
         ];
         const rand = (n) => n.toLocaleString('en-ZA');
         const fmtLeft = (ms) => {
@@ -209,7 +209,7 @@
             $('#auction-grid').innerHTML = LOTS.map((l, i) => `
                 <article class="reveal visible rounded-3xl bg-white ring-1 ring-black/5 p-5 flex flex-col hover:shadow-soft transition">
                     <div class="flex items-start justify-between">
-                        <span class="text-4xl" aria-hidden="true">${l.emoji}</span>
+                        <span class="text-brand-700" aria-hidden="true">${l.emoji}</span>
                         <span class="text-[11px] font-semibold px-2.5 py-1 rounded-full ${l.ends - Date.now() < 3600e3 ? 'bg-red-50 text-red-600' : 'bg-brand-50 text-brand-700'}" data-countdown="${i}">${fmtLeft(l.ends - Date.now())}</span>
                     </div>
                     <h3 class="mt-4 font-bold text-brand-900">${l.crop}</h3>
