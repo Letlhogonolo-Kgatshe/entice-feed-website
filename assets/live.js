@@ -51,7 +51,7 @@
             options: baseOpts({ plugins: { legend: { display: !dark, position: 'bottom', labels: { boxWidth: 10, usePointStyle: true, font: { size: 11 }, filter: (i) => !i.text.startsWith('_') } },
                                             tooltip: { filter: (i) => !i.dataset.label.startsWith('_') } },
                 scales: { x: { ticks: { maxTicksLimit: 8, font: { size: 10 } }, grid: { display: false } },
-                          y: { suggestedMin: -2, suggestedMax: 2.5, ticks: { font: { size: 10 } }, grid: { color: '#f1f1f1' } } } }),
+                          y: { suggestedMin: -2, suggestedMax: 2.5, ticks: { font: { size: 10 } } } } }),
         };
     }
 
@@ -113,7 +113,7 @@
             options: baseOpts({ plugins: { legend: { position: 'bottom', labels: { boxWidth: 10, usePointStyle: true, font: { size: 11 }, filter: (i) => !i.text.startsWith('_') } },
                 tooltip: { filter: (i) => !i.dataset.label.startsWith('_'), callbacks: { label: (c) => `${c.dataset.label}: ${zar(c.parsed.y)}` } } },
                 scales: { x: { ticks: { maxTicksLimit: 8, font: { size: 10 } }, grid: { display: false } },
-                          y: { ticks: { font: { size: 10 }, callback: (v) => zar(v) }, grid: { color: '#f1f1f1' } } } }),
+                          y: { ticks: { font: { size: 10 }, callback: (v) => zar(v) } } } }),
         });
         const pEnd = pf[pf.length - 1];
         $('#price-now').innerHTML = `<span class="block text-xl font-extrabold text-brand-900">${zar(pLast)}</span><span class="text-[11px] text-gray-500">per ton · ${mLabel(lastPrice.month)}</span>`;
@@ -149,7 +149,7 @@
             ] },
             options: baseOpts({ plugins: { legend: { position: 'bottom', labels: { boxWidth: 10, usePointStyle: true, font: { size: 11 } } },
                 tooltip: { callbacks: { afterBody: (items) => { const m = r.months[items[0].dataIndex]; return `${m.pctOfNormal ?? '–'}% of normal · ${m.probBelow}% of members dry`; } } } },
-                scales: { x: { grid: { display: false }, ticks: { font: { size: 10 } } }, y: { beginAtZero: true, ticks: { font: { size: 10 } }, grid: { color: '#f1f1f1' } } } }),
+                scales: { x: { grid: { display: false }, ticks: { font: { size: 10 } } }, y: { beginAtZero: true, ticks: { font: { size: 10 } } } } }),
         });
         const dry = r.months.filter((m) => m.pctOfNormal != null && m.pctOfNormal < 80).map((m) => mLabel(m.month));
         const total = r.months.reduce((s, m) => s + m.mm, 0), normal = r.months.reduce((s, m) => s + m.normalMm, 0);

@@ -41,7 +41,7 @@
                     <span class="text-xl font-extrabold tracking-tight text-brand-900">Entice<span class="text-brand-500">Feed</span></span>
                 </a>
                 <nav class="hidden md:flex items-center gap-1 text-sm font-medium" aria-label="Main">${PAGES.map((p) => navLink(p)).join('')}</nav>
-                <a href="contact.html?topic=Demo%20request" class="hidden md:inline-flex px-4 py-2.5 rounded-xl text-sm font-semibold bg-brand-700 text-white hover:bg-brand-900 transition shadow-soft">Request a demo</a>
+                <div class="hidden md:flex items-center gap-3"><div class="hidden xl:block"><div data-style-switch></div></div><a href="contact.html?topic=Demo%20request" class="inline-flex px-4 py-2.5 rounded-xl text-sm font-semibold bg-brand-700 text-white hover:bg-brand-900 transition shadow-soft">Request a demo</a></div>
                 <button id="menu-btn" class="md:hidden w-11 h-11 grid place-items-center rounded-xl text-brand-900 hover:bg-brand-50" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
                     <svg id="menu-icon" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
                 </button>
@@ -50,6 +50,7 @@
         <nav id="mobile-menu" class="md:hidden hidden bg-white border-t border-gray-100 shadow-lg" aria-label="Mobile">
             <div class="px-4 py-4 grid gap-1 text-base font-medium">${PAGES.map((p) => navLink(p, true)).join('')}
                 <a href="contact.html?topic=Demo%20request" class="mt-2 px-3 py-3 rounded-xl bg-brand-700 text-white text-center font-semibold">Request a demo</a>
+                <div class="mt-3 flex items-center gap-3 px-3"><span class="text-sm text-gray-500">Style</span><div data-style-switch></div></div>
             </div>
         </nav>`;
     document.body.prepend(header);
@@ -73,8 +74,9 @@
                 <li>123 Agri Lane, Johannesburg</li><li><a href="tel:+27115550123" class="hover:text-white">+27 11 555 0123</a></li>
                 <li><a href="mailto:invest@enticefeed.com" class="hover:text-white">invest@enticefeed.com</a></li></ul></div>
         </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-8 flex items-center gap-3 text-sm"><span>Style</span><div data-style-switch class="on-dark"></div></div>
         <div class="border-t border-white/10"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row justify-between gap-2 text-xs">
-            <p>© ${new Date().getFullYear()} Entice Feed Pty Ltd. All rights reserved.</p><p>Proudly South African 🇿🇦</p></div></div>`;
+            <p>© ${new Date().getFullYear()} Entice Feed Pty Ltd. All rights reserved.</p><p>Proudly South African</p></div></div>`;
     document.body.appendChild(footer);
 
     const top = document.createElement('button');
