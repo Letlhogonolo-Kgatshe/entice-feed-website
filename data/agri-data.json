@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23T15:27:57.816Z",
+ "updated": "2026-11-30T16:17:25.736Z",
  "regions": [
   {
    "id": "fs",
@@ -928,17 +928,17 @@
    "months": [
     {
      "month": "2026-12",
-     "mm": 121,
+     "mm": 101,
      "normalMm": 87,
-     "pctOfNormal": 138,
-     "probBelow": 18
+     "pctOfNormal": 115,
+     "probBelow": 29
     },
     {
      "month": "2027-01",
-     "mm": 103,
+     "mm": 115,
      "normalMm": 91,
-     "pctOfNormal": 114,
-     "probBelow": 39
+     "pctOfNormal": 126,
+     "probBelow": 25
     },
     {
      "month": "2027-02",
@@ -960,6 +960,13 @@
      "normalMm": 42,
      "pctOfNormal": 91,
      "probBelow": 59
+    },
+    {
+     "month": "2027-05",
+     "mm": 17,
+     "normalMm": 19,
+     "pctOfNormal": 91,
+     "probBelow": 65
     }
    ]
   },
@@ -973,17 +980,17 @@
    "months": [
     {
      "month": "2026-12",
-     "mm": 123,
+     "mm": 109,
      "normalMm": 95,
-     "pctOfNormal": 130,
+     "pctOfNormal": 115,
      "probBelow": 18
     },
     {
      "month": "2027-01",
-     "mm": 100,
+     "mm": 110,
      "normalMm": 91,
-     "pctOfNormal": 110,
-     "probBelow": 37
+     "pctOfNormal": 121,
+     "probBelow": 20
     },
     {
      "month": "2027-02",
@@ -1005,6 +1012,13 @@
      "normalMm": 40,
      "pctOfNormal": 72,
      "probBelow": 65
+    },
+    {
+     "month": "2027-05",
+     "mm": 16,
+     "normalMm": 19,
+     "pctOfNormal": 80,
+     "probBelow": 67
     }
    ]
   },
@@ -1018,17 +1032,17 @@
    "months": [
     {
      "month": "2026-12",
-     "mm": 165,
+     "mm": 156,
      "normalMm": 144,
-     "pctOfNormal": 114,
-     "probBelow": 14
+     "pctOfNormal": 108,
+     "probBelow": 18
     },
     {
      "month": "2027-01",
-     "mm": 140,
+     "mm": 148,
      "normalMm": 131,
-     "pctOfNormal": 107,
-     "probBelow": 31
+     "pctOfNormal": 113,
+     "probBelow": 29
     },
     {
      "month": "2027-02",
@@ -1050,6 +1064,13 @@
      "normalMm": 41,
      "pctOfNormal": 117,
      "probBelow": 45
+    },
+    {
+     "month": "2027-05",
+     "mm": 20,
+     "normalMm": 15,
+     "pctOfNormal": 130,
+     "probBelow": 49
     }
    ]
   },
@@ -1063,17 +1084,17 @@
    "months": [
     {
      "month": "2026-12",
-     "mm": 146,
+     "mm": 136,
      "normalMm": 107,
-     "pctOfNormal": 137,
-     "probBelow": 6
+     "pctOfNormal": 127,
+     "probBelow": 10
     },
     {
      "month": "2027-01",
-     "mm": 130,
+     "mm": 133,
      "normalMm": 107,
-     "pctOfNormal": 121,
-     "probBelow": 22
+     "pctOfNormal": 124,
+     "probBelow": 8
     },
     {
      "month": "2027-02",
@@ -1095,6 +1116,13 @@
      "normalMm": 45,
      "pctOfNormal": 118,
      "probBelow": 33
+    },
+    {
+     "month": "2027-05",
+     "mm": 34,
+     "normalMm": 21,
+     "pctOfNormal": 163,
+     "probBelow": 25
     }
    ]
   },
@@ -1108,17 +1136,17 @@
    "months": [
     {
      "month": "2026-12",
-     "mm": 12,
+     "mm": 10,
      "normalMm": 16,
-     "pctOfNormal": 72,
-     "probBelow": 67
+     "pctOfNormal": 61,
+     "probBelow": 73
     },
     {
      "month": "2027-01",
-     "mm": 16,
+     "mm": 15,
      "normalMm": 13,
-     "pctOfNormal": 124,
-     "probBelow": 59
+     "pctOfNormal": 112,
+     "probBelow": 49
     },
     {
      "month": "2027-02",
@@ -1140,6 +1168,13 @@
      "normalMm": 40,
      "pctOfNormal": 103,
      "probBelow": 49
+    },
+    {
+     "month": "2027-05",
+     "mm": 93,
+     "normalMm": 66,
+     "pctOfNormal": 142,
+     "probBelow": 22
     }
    ]
   }
