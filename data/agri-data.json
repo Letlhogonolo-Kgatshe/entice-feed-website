@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T16:26:46.757Z",
+ "updated": "2026-12-14T21:45:13.434Z",
  "regions": [
   {
    "id": "fs",
@@ -927,18 +927,11 @@
    "season": "summer",
    "months": [
     {
-     "month": "2026-12",
-     "mm": 105,
-     "normalMm": 87,
-     "pctOfNormal": 120,
-     "probBelow": 25
-    },
-    {
      "month": "2027-01",
-     "mm": 122,
+     "mm": 128,
      "normalMm": 91,
-     "pctOfNormal": 134,
-     "probBelow": 18
+     "pctOfNormal": 141,
+     "probBelow": 29
     },
     {
      "month": "2027-02",
@@ -979,17 +972,10 @@
    "season": "summer",
    "months": [
     {
-     "month": "2026-12",
-     "mm": 122,
-     "normalMm": 95,
-     "pctOfNormal": 129,
-     "probBelow": 20
-    },
-    {
      "month": "2027-01",
-     "mm": 120,
+     "mm": 131,
      "normalMm": 91,
-     "pctOfNormal": 132,
+     "pctOfNormal": 144,
      "probBelow": 12
     },
     {
@@ -1031,18 +1017,11 @@
    "season": "summer",
    "months": [
     {
-     "month": "2026-12",
-     "mm": 138,
-     "normalMm": 144,
-     "pctOfNormal": 95,
-     "probBelow": 41
-    },
-    {
      "month": "2027-01",
      "mm": 159,
      "normalMm": 131,
-     "pctOfNormal": 122,
-     "probBelow": 20
+     "pctOfNormal": 121,
+     "probBelow": 16
     },
     {
      "month": "2027-02",
@@ -1083,18 +1062,11 @@
    "season": "summer",
    "months": [
     {
-     "month": "2026-12",
-     "mm": 144,
-     "normalMm": 107,
-     "pctOfNormal": 135,
-     "probBelow": 4
-    },
-    {
      "month": "2027-01",
-     "mm": 143,
+     "mm": 145,
      "normalMm": 107,
-     "pctOfNormal": 134,
-     "probBelow": 12
+     "pctOfNormal": 136,
+     "probBelow": 16
     },
     {
      "month": "2027-02",
@@ -1135,18 +1107,11 @@
    "season": "winter",
    "months": [
     {
-     "month": "2026-12",
-     "mm": 17,
-     "normalMm": 16,
-     "pctOfNormal": 106,
-     "probBelow": 43
-    },
-    {
      "month": "2027-01",
      "mm": 11,
      "normalMm": 13,
-     "pctOfNormal": 85,
-     "probBelow": 59
+     "pctOfNormal": 83,
+     "probBelow": 63
     },
     {
      "month": "2027-02",
